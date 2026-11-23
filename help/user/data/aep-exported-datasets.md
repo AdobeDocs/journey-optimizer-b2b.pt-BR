@@ -23,9 +23,9 @@ topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
 autotag-review: '2026-09-29T00:00:00.000Z'
-source-git-commit: 801025ee02617d56fc8ab933b59385bca38f5097
+source-git-commit: ddeb4c1a777efa3449470a32784065a14eb6e7d1
 workflow-type: tm+mt
-source-wordcount: '4845'
+source-wordcount: '4862'
 ht-degree: 7%
 ---
 
@@ -388,6 +388,12 @@ Cada registro descreve um evento da Web, de email ou de outra atividade compatí
 
 ### Cancelar inscrição de email (`directMarketing.emailUnsubscribed`)
 
+Os eventos de cancelamento de inscrição de email são originados em [!DNL Adobe Marketo Engage] e são importados para [!DNL Journey Optimizer B2B Edition].
+
+>[!NOTE]
+>
+>Para este evento, `_experience.journeyOrchestration.stepEvents.journeyID` e `_experience.journeyOrchestration.stepEvents.nodeID` estão sempre vazios.
+
 | Nome do campo | Relação | O que isso lhe diz |
 |------------|-------------|-------------|
 | `_id` | ID do registro | Identificador da atividade. |
@@ -404,8 +410,8 @@ Cada registro descreve um evento da Web, de email ou de outra atividade compatí
 | `directMarketing.mailingKey.sourceKey` |  | Identificador completo do conteúdo do email. |
 | `directMarketing.mailingName` |  | Nome da mala direta. |
 | `directMarketing.email` |  | Endereço de email. |
-| `_experience.journeyOrchestration.stepEvents.journeyID` | Corresponde a `AJOB2B-1_5_4-person_journey` (`_id`) | ID da jornada (se atribuída). |
-| `_experience.journeyOrchestration.stepEvents.nodeID` | Corresponde a `AJOB2B-1_5_4-person_journey_node` (`_id`) | Jornada a ID do nó (se atribuída). |
+| `_experience.journeyOrchestration.stepEvents.journeyID` |  | Sempre vazio para eventos de cancelamento de inscrição por email. |
+| `_experience.journeyOrchestration.stepEvents.nodeID` |  | Sempre vazio para eventos de cancelamento de inscrição por email. |
 
 ### Email aberto (`directMarketing.emailOpened`)
 
