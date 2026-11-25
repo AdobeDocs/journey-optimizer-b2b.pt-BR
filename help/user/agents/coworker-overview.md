@@ -43,7 +43,7 @@ Localizar jornadas de conta e pessoa existentes, criar novas jornadas preliminar
 
 O [!DNL Coworker] respeita as [permissões de produto](../admin/user-management.md#b2b-product-permissions) existentes da sua organização. Você só pode realizar ações que já têm permissão. Os administradores controlam quando você tem acesso de gravação. Para conhecer os requisitos de acesso, consulte [Habilitar acesso à IA](../ai-coworker/enable-ai-access.md).
 
-[!DNL Coworker] funciona no ecossistema do Adobe, não apenas em [!DNL Journey Optimizer B2B Edition]. Para conhecer seus recursos mais amplos, consulte a [visão geral do Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview){target="_blank"}. Para obter instruções sobre como abrir o aplicativo e iniciar conversas, use o [Guia de Interface do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+[!DNL Coworker] funciona no ecossistema do Adobe, não apenas em [!DNL Journey Optimizer B2B Edition]. Para conhecer seus recursos mais amplos, consulte a [visão geral do Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/overview){target="_blank"}. Para obter instruções sobre como abrir o aplicativo e iniciar conversas, use o [Guia de Interface do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## Habilidades de jornada {#skills}
 

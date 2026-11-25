@@ -50,7 +50,7 @@ Para obter os identificadores de habilidades de pesquisa, criação e regras e s
 * [orientação sobre a criação de Jornadas](#journey-creation-skills): prepare um resumo e revise um rascunho antes da criação.
 * [Orientação de observabilidade do Jornada](#journey-observability-skills): faça perguntas sobre como contas e pessoas se movem pelas jornadas ativas.
 
-Para obter instruções sobre como abrir o aplicativo e iniciar conversas, use o [Guia de Interface do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Para obter instruções sobre como abrir o aplicativo e iniciar conversas, use o [Guia de Interface do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## Habilidades de criação de jornadas {#journey-creation-skills}
 
