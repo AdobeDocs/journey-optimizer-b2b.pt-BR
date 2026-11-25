@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c2d3ba94927361f7695e901ef9071bdd4ded8f7d
+source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
 workflow-type: tm+mt
-source-wordcount: '858'
+source-wordcount: '895'
 ht-degree: 7%
 ---
 # Recursos de IA no Journey Optimizer B2B Edition
@@ -54,9 +54,11 @@ Use os recursos de IA do [!DNL Adobe Journey Optimizer B2B Edition] para gerar c
 
 ## Usar o aplicativo [!DNL Coworker] {#coworker-app}
 
-Use a interface do aplicativo [!DNL CX Enterprise Coworker] para todos os fluxos de trabalho do chat diferentes da geração de conteúdo. Faça perguntas sobre o produto, explore insights operacionais e use [habilidades de jornada](../agents/journey-agent.md) e [habilidades de público-alvo para contas B2B e pessoas](../agents/audience-agent-b2b.md). A geração de conteúdo permanece disponível em [!DNL Journey Optimizer B2B Edition].
+Use a interface do aplicativo [!DNL CX Enterprise Coworker] para todos os fluxos de trabalho do chat diferentes da geração de conteúdo. Faça perguntas sobre o produto, explore insights operacionais e use [habilidades de jornada](../agents/journey-skills.md) e [habilidades de público-alvo para contas B2B e pessoas](../agents/audience-skills-b2b.md). A geração de conteúdo permanece disponível em [!DNL Journey Optimizer B2B Edition].
 
-Para obter instruções sobre como abrir o aplicativo, iniciar conversas e usar recursos de chat, consulte o [guia de interface do CX Coworker](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide){target="_blank"}.
+Para tarefas de jornada com suporte, requisitos de aprovação e exemplos de fluxos de trabalho, consulte [Colaborador no Adobe Journey Optimizer B2B Edition](../agents/coworker-overview.md).
+
+Para obter instruções sobre como abrir o aplicativo, iniciar conversas e usar recursos de chat, consulte o [guia de interface do CX Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 Considere qual tipo de consulta você precisa antes de enviar uma consulta de chat do [!DNL Coworker].
 
@@ -78,7 +80,7 @@ _Os insights operacionais_ referem-se às respostas que o [!DNL Coworker] gera s
 * Quantos públicos-alvo de conta nunca foram usados em nenhuma jornada?
 * Qual interesse de solução de uso do jornada ativo _x_?
 
-Você pode fazer [!DNL Coworker] perguntas sobre seus insights operacionais nos seguintes domínios:
+A tabela a seguir descreve as perguntas dos insights operacionais, não todos os recursos do [!DNL Coworker]. A criação e a modificação da jornada são [fluxos de trabalho de habilidades da jornada](../agents/coworker-overview.md#skills) separados. Esses fluxos de trabalho são compatíveis com jornadas de conta e pessoa, com alterações aplicadas aos rascunhos salvos.
 
 | Domínio | Metadados compatíveis | Metadados incompatíveis |
 | --- | --- | --- |
@@ -115,4 +117,4 @@ Com uma compreensão geral do chat do [!DNL Coworker], prossiga para habilitá-l
 
 * [Habilitar o acesso aos recursos de IA](./enable-ai-access.md)
 * [Orientação para perguntas](./question-guidance.md)
-* [guia de interface do CX Coworker](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide){target="_blank"}
+* [guia de interface do CX Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}

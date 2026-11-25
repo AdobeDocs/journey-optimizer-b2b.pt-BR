@@ -18,7 +18,7 @@ level_v2:
     internal-label: Beginner
 autotag-review: 2026-03-30T21:37:51.618Z
 TQID: https://experienceleague.adobe.com/e1CT6SECzRUs4GDSIVB4okY7rvhXaedeec0k27r-6aA
-source-git-commit: 0ce0bd0bae3557e780ec960f5e01b3ee9a57100d
+source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
 workflow-type: tm+mt
 source-wordcount: '1454'
 ht-degree: 5%
@@ -33,7 +33,7 @@ Em um mercado B2B, vários indivíduos geralmente tomam decisões de compra. Ess
 
 ## Competências do público
 
-Use [habilidades de público-alvo para contas B2B e pessoas](../agents/audience-agent-b2b.md) para gerar um modelo de função de grupo de compra a partir da detecção de intenção própria e do mapeamento de persona. No fluxo guiado, é possível identificar perfis vinculados a um produto, revisar mapeamentos de função para pessoa recomendados pela IA e refinar o modelo com linguagem natural antes de publicá-lo.
+Use [habilidades de público-alvo para contas B2B e pessoas](../agents/audience-skills-b2b.md) para gerar um modelo de função de grupo de compra a partir da detecção de intenção própria e do mapeamento de persona. No fluxo guiado, é possível identificar perfis vinculados a um produto, revisar mapeamentos de função para pessoa recomendados pela IA e refinar o modelo com linguagem natural antes de publicá-lo.
 
 **Solicitações para tentar:**
 
@@ -173,7 +173,7 @@ Consulte [Pontuações de completude](./completeness-scores.md) para obter infor
 
 1. Na caixa de diálogo, altere o valor de **[!UICONTROL Membros necessários]** para cada função definida, conforme necessário.
 
-   Você pode inserir o valor ou clicar em **&plus;** ou **-** para aumentar ou diminuir o valor.
+   Você pode inserir o valor ou clicar em **&amp;plus;** ou **-** para aumentar ou diminuir o valor.
 
    ![Caixa de diálogo de configurações de pontuação de integridade do modelo de funções](./assets/buying-group-details-edit-roles-completeness-settings-dialog.png){width="450"}
 
@@ -225,4 +225,4 @@ Você pode excluir um modelo de funções se ele estiver no status _Rascunho_.
 
 ## Vídeo de visão geral {#overview-video}
 
->[!VIDEO](https://video.tv.adobe.com/v/3453306/?captions=por_br&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3433079/?learn=on)
