@@ -31,20 +31,28 @@ topic_v2:
     internal-label: Insights
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
-source-wordcount: '526'
-ht-degree: 15%
+source-wordcount: '605'
+ht-degree: 9%
 ---
 # Painel de engajamento na Web
 
-O painel de envolvimento da Web fornece visibilidade sobre como os visitantes da Web interagem com o conteúdo principal. Ele segmenta dados em todos os setores e regiões da conta para ajudar você a entender as tendências de engajamento. Use esse painel para apoiar a tomada de decisões estratégicas, identificando padrões de comportamento na Web que informam a estratégia de conteúdo e o direcionamento de conta.
+Use o painel de envolvimento com a Web em [!DNL Adobe Journey Optimizer B2B Edition] para entender como os visitantes interagem com suas páginas da Web. Revise as exibições de página, o compartilhamento de exibições de visitantes conhecidos e desconhecidos e a atividade por região da conta e setor.
 
 Para acessar o _painel de Envolvimento da Web_, selecione o item **[!UICONTROL Painel]** na navegação à esquerda. Em seguida, selecione a guia **[!UICONTROL Envolvimento da Web]** na parte superior da página.
 
 ![Painel de participação na Web](./assets/web-engagement-dashboard.png){width="700" zoomable="yes"}
 
-## Filtrar os dados
+## População do painel {#dashboard-population}
+
+O painel conta as exibições de página, incluindo as exibições repetidas pelo mesmo visitante. Os totais de exibição de página são contagens de atividades, não contagens de visitantes únicos. As porcentagens de visitante conhecidas e desconhecidas representam o compartilhamento de exibições de página de cada grupo.
+
+A região da conta e os gráficos do setor exigem uma associação de conta ativa. Eles podem não incluir todas as exibições mostradas em [Principais exibições de página](#top-page-views).
+
+Ao contrário do [painel Visão geral do engajamento](./engagement-dashboard.md), que conta contas distintas, grupos de compras e pessoas com atividades correspondentes, este painel mede o volume de atividades da Web. Os dois painéis medem diferentes aspectos do engajamento, de modo que seus totais não são diretamente comparáveis.
+
+## Filtrar os dados {#filter-data}
 
 Clique no ícone _Filtro_ ( ![Ícone Filtro](../assets/do-not-localize/icon-filter.svg) ) na parte superior esquerda para filtrar os dados exibidos usando qualquer um dos seguintes atributos:
 
@@ -54,7 +62,7 @@ Clique no ícone _Filtro_ ( ![Ícone Filtro](../assets/do-not-localize/icon-filt
 
 ![Filtrar os dados exibidos por atributos](./assets/web-engagement-dashboard-filters-dialog.png){width="500"}
 
-Selecione quantos valores para cada atributo que deseja usar para filtrar os dados e clique em **[!UICONTROL Aplicar]**.
+Select tantos valores para cada atributo quanto desejar usar para filtrar os dados e clique em **[!UICONTROL Aplicar]**.
 
 ## [!UICONTROL Principais visualizações de página] {#top-page-views}
 
@@ -63,12 +71,12 @@ Selecione quantos valores para cada atributo que deseja usar para filtrar os dad
 >title="Principais visualizações da página"
 >abstract="As páginas visualizadas com mais frequência no site, o que permite identificar qual conteúdo direciona mais tráfego."
 
-Esta tabela exibe as 10 páginas da Web mais visualizadas, ajudando você a identificar qual conteúdo tem mais correspondência com os visitantes. Os dados incluem:
+Esta tabela exibe as 10 páginas da Web mais visualizadas, ajudando você a identificar qual conteúdo é mais popular entre os visitantes. Os dados incluem:
 
 | Coluna | Descrição |
 | ------ | ----------- |
 | Nome da página | O nome ou título da página da Web. |
-| Total de visualizações | O número total de vezes que a página foi visualizada. |
+| Total de visualizações | O número total de vezes que a página foi visualizada, incluindo visualizações repetidas pelo mesmo visitante. |
 | Visitantes conhecidos (%) | A porcentagem de exibições de página atribuídas aos visitantes conhecidos (identificados). |
 | Visitantes desconhecidos (%) | A porcentagem de exibições de página atribuídas a visitantes desconhecidos (anônimos). |
 
@@ -79,9 +87,9 @@ Esta tabela exibe as 10 páginas da Web mais visualizadas, ajudando você a iden
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="Visualizações da página por região da conta"
->abstract="Distribuição de visitante da web segmentada pela região geográfica das contas associadas."
+>abstract="Contagens de exibições de página por região geográfica de contas ativamente associadas."
 
-Essa visualização exibe as contagens de visitantes segmentadas pela região da conta. Ele ilustra como o tráfego da Web varia em diferentes regiões geográficas, permitindo que você adapte conteúdo e campanhas a públicos regionais. Passe o mouse sobre uma barra no gráfico para ver os detalhes, incluindo:
+Essa visualização exibe as contagens de exibição de página por região de conta para exibições com uma associação de conta ativa. Use-a para comparar a atividade da Web entre regiões. Passe o mouse sobre uma barra no gráfico para exibir os seguintes detalhes:
 
 * Região do nome da conta
 * Contagem de exibições de página
@@ -93,16 +101,16 @@ Essa visualização exibe as contagens de visitantes segmentadas pela região da
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="Visualizações da página por setor da conta"
->abstract="Distribuição de visitantes da web segmentada pela classificação do setor das contas associadas."
+>abstract="Contagens de exibições de página pela classificação setorial de contas ativamente associadas."
 
-Essa visualização exibe as contagens de visitantes segmentadas pelo setor da conta. Use este gráfico para entender como o tráfego da Web varia entre diferentes setores, permitindo que você desenvolva estratégias de conteúdo específicas do setor. Passe o mouse sobre uma barra no gráfico para ver os detalhes, incluindo:
+Essa visualização exibe as contagens de exibições de página por setor de conta para exibições com uma associação de conta ativa. Use-a para comparar a atividade da Web entre os setores. Passe o mouse sobre uma barra no gráfico para exibir os seguintes detalhes:
 
 * Nome do setor da conta
 * Contagem de exibições de página
 
 ![Visualizações de página por setor da conta](./assets/web-engagement-dashboard-page-views-by-account-industry.png){width="500" zoomable="yes"}
 
-## Interagir com os dados
+## Interagir com os dados {#engage-with-data}
 
 Para se envolver com os dados, use _Mais_ (**...**) no canto superior direito de cada gráfico e escolha **[!UICONTROL Exibir mais]** para exibir dados e insights estendidos.
 
