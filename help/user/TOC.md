@@ -1,10 +1,10 @@
 ---
 user-guide-title: Documentação do Journey Optimizer B2B Edition
 user-guide-description: Saiba mais sobre o Adobe Journey Optimizer B2B Edition e como ele pode ser usado para orquestrar jornadas de contas e de grupos de compra por meio da IA generativa integrada e da automação líder do setor.
-source-git-commit: 81b4844bc7b333baaa2218639a542fefd512102f
+source-git-commit: d6d06ea60fad744b200e8c6ab19c16efe8a23d24
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 78%
+source-wordcount: '480'
+ht-degree: 77%
 ---
 
 # Guia do usuário do Journey Optimizer B2B Edition {#user}
@@ -63,6 +63,9 @@ ht-degree: 78%
     + [Nós externos](./journeys/external-nodes.md)
   + [Detalhes da jornada](./journeys/journey-details.md)
 + Conteúdo da jornada {#journey-content}
+  + Gerenciamento de marketing de canal {#channel-marketing}
+    + [Visão geral do consentimento](./content/channels-consent-preferences.md)
+    + [Alinhamento de recusa de email](./content/opt-out-alignment.md)
   + [Canal de SMS](./content/sms-authoring.md)
   + [Canal do WhatsApp](./content/whatsapp-authoring.md)
   + Canal de email {#email-channel}
@@ -80,7 +83,6 @@ ht-degree: 78%
     + [Design de experiência online](./content/web-experience-design.md)
     + [Aplicativos de página única](./content/web-single-page-applications.md)
   + [Tokens de personalização](./content/personalization-my-tokens.md)
-  + [Preferências de consentimento](./content/channels-consent-preferences.md)
 + Públicos-alvo {#audiences}
   + [Públicos da Experience Platform](./audiences/account-audience-overview.md)
   + [Públicos-alvo externos](./audiences/target-external-audience.md)
