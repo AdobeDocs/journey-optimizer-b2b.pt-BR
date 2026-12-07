@@ -69,7 +69,7 @@ Com um console de desenvolvedor do Experience Platform e uma configuração do [
 | `META_SCOPE` | Com relação a [!DNL Journey Optimizer B2B] e [!DNL Marketo Engage], esse valor é fixo e sempre é definido como: `ent_dataservices_sdk`. | `ent_dataservices_sdk` |
 | `CONTAINER_ID` | O container `global` contém todas as classes, grupos de campos de esquema, tipos de dados e esquemas padrão fornecidos pelo parceiro da Adobe e da Experience Platform. Com relação a [!DNL Marketo], esse valor é fixo e sempre é definido como `global`. | `global` |
 | `TECHNICAL_ACCOUNT_ID` | Uma credencial usada para integrar ao Adobe I/O. | `D42AEVJZTTJC6LZADUBVPA15@techacct.adobe.com` |
-| `IMS` | O Sistema Identity Management (IMS) fornece a estrutura para autenticação de serviços da Adobe. Com relação a [!DNL Journey Optimizer B2B] e [!DNL Marketo Engage], esse valor é fixo e sempre é definido como: `ims-na1.adobelogin.com`. | `ims-na1.adobelogin.com` |
+| `IMS` | O Sistema de gerenciamento de identidades (IMS) fornece a estrutura para autenticação de serviços da Adobe. Com relação a [!DNL Journey Optimizer B2B] e [!DNL Marketo Engage], esse valor é fixo e sempre é definido como: `ims-na1.adobelogin.com`. | `ims-na1.adobelogin.com` |
 | `IMS_ORG` | Uma entidade corporativa que pode ser proprietária ou licenciar produtos e serviços e permitir acesso a seus membros. | `ABCEH0D9KX6A7WA7ATQE0TE@adobeOrg` |
 | `SANDBOX_NAME` | O nome da partição de sandbox virtual que você está usando. | `prod` |
 | `TENANT_ID` | Uma ID usada para garantir que os recursos criados tenham o namespace adequado e estejam contidos na organização. | `b2bcdpproductiontest` |
@@ -79,7 +79,7 @@ Com um console de desenvolvedor do Experience Platform e uma configuração do [
 
 ### Execute os scripts
 
-Depois que os valores de ambiente estiverem no lugar, use a interface [!DNL Postman] para executar o script para criar namespaces e esquemas. Selecione a pasta raiz do utilitário gerador automático e, em seguida, selecione **[!DNL Run]** no cabeçalho superior.
+Depois que os valores de ambiente estiverem no lugar, use a interface [!DNL Postman] para executar o script para criar namespaces e esquemas. Select a pasta raiz do utilitário gerador automático e selecione **[!DNL Run]** no cabeçalho superior.
 
 ![Pasta raiz do gerador de Namespaces e Esquemas na interface do usuário do Postman](./assets/namespaces-schemas-postman-root-folder.png){width="500" zoomable="yes"}
 
