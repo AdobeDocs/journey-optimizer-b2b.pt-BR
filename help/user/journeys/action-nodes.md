@@ -46,14 +46,14 @@ Em uma jornada de conta, use uma ação nas contas quando quiser aplicar uma alt
 | ------ | ----------- |
 | [!UICONTROL Momento Interessante na Conta] | Tipo (email, marco ou Web)<br/>Descrição (opcional) |
 | [!UICONTROL Ativar para destino] | Selecionar um destino |
-| [!UICONTROL Adicionar conta à (outra) Jornada] | Selecionar jornada de conta em tempo real |
+| [!UICONTROL Adicionar conta à (outra) Jornada] | jornada de conta ao vivo do Select |
 | [!UICONTROL Adicionar à lista de contas] | Selecionar lista de contas estáticas em tempo real |
-| [!UICONTROL Desativar do destino] | Selecionar público virtual existente<br/>Selecionar destino |
-| [!UICONTROL Remover Conta da Jornada] | Selecionar jornada de conta em tempo real |
-| [!UICONTROL Remover da lista de contas] | Selecionar uma lista de contas estáticas em tempo real |
-| [!UICONTROL Atualizar perfil da conta] | Selecionar atributo<br/>Novo valor |
-| [!UICONTROL Atualizar Estágio do Grupo de Compras] | Selecionar interesse de solução<br/>Selecionar estágio de grupo de compras |
-| [!UICONTROL Atualizar Status do Grupo de Compras] | Selecionar status de interesse da solução<br/>(obrigatório, máximo de 50 caracteres) |
+| [!UICONTROL Desativar do destino] | Público virtual existente do Select<br/>destino do Select |
+| [!UICONTROL Remover Conta da Jornada] | jornada de conta ao vivo do Select |
+| [!UICONTROL Remover da lista de contas] | Select: uma lista de contas estáticas em tempo real |
+| [!UICONTROL Atualizar perfil da conta] | Atributo Select<br/>Novo valor |
+| [!UICONTROL Atualizar Estágio do Grupo de Compras] | Interesse na solução da Select<br/>estágio de grupo de compras do Select |
+| [!UICONTROL Atualizar Status do Grupo de Compras] | Interesse na solução da Select<br/>Status (obrigatório, máximo de 50 caracteres) |
 
 >[!NOTE]
 >
@@ -71,7 +71,7 @@ Em uma jornada de conta, use uma ação nas contas quando quiser aplicar uma alt
 
 1. Nas propriedades do nó à direita, escolha **[!UICONTROL Contas]** para a ação.
 
-1. Selecione uma ação na lista e defina quaisquer valores para a ação.
+1. Select uma ação da lista e defina quaisquer valores para a ação.
 
    Nó do ![Jornada - executar uma ação em uma conta](./assets/node-take-action-account.png){width="700" zoomable="yes"}
 
@@ -93,7 +93,7 @@ _Para adicionar Ativar para o nó de destino :_
 
 1. Com o nó _Realizar uma ação_ selecionado na tela de jornada, defina a **[!UICONTROL Ação nas contas]** como **[!UICONTROL Ativar para o destino]**.
 
-1. Clique em **[!UICONTROL Selecionar destino]**.
+1. Clique em **[!UICONTROL Select destination]**.
 
    ![Nó do Jornada - executar uma ação nas contas - ativar para o destino](./assets/node-activate-destination-select-destination.png){width="600" zoomable="yes"}
 
@@ -111,9 +111,9 @@ _Para adicionar Desativar do nó de destino :_
 
    ![Nó de Jornada - execute uma ação nas contas - desativar do menu de destino](./assets/node-deactivate-destination-menu.png){width="500" zoomable="yes"}
 
-1. Em **[!UICONTROL Público-alvo virtual]**, clique em **[!UICONTROL Selecionar público-alvo virtual existente]** e escolha o público-alvo virtual cujas contas você deseja remover do destino.
+1. Em **[!UICONTROL Público-alvo virtual]**, clique em **[!UICONTROL Público-alvo virtual existente do Select]** e escolha o público-alvo virtual cujas contas você deseja remover do destino.
 
-1. Em **[!UICONTROL Desativar do destino]**, clique em **[!UICONTROL Selecionar destino]** e escolha o destino do qual remover contas.
+1. Em **[!UICONTROL Desativar do destino]**, clique em **[!UICONTROL Destino do Select]** e escolha o destino do qual remover contas.
 
    Após configurar o nó _Desativar do destino_, ele mostra o público-alvo virtual e o destino selecionados.
 
@@ -129,18 +129,18 @@ Em uma jornada de conta ou pessoa, use uma ação em pessoas quando quiser aplic
 | ------- | ------ | ------------ | ----------- |
 | [Journey Optimizer B2B](#journey-optimizer-b2b-actions) | [!UICONTROL Adicionar pessoa à (outra) jornada] | <li>Jornada de Conta (Ação em Pessoas) <li>Jornada da pessoa | <li>Selecione a jornada da pessoa ativa |
 | | [!UICONTROL Adicionar ao público-alvo externo do cliente] | <li>Jornada de conta <li>Jornada da pessoa | <li>Selecionar público-alvo do cliente externo |
-| | [!UICONTROL Adicionar à Lista de Pessoas] | <li>Jornada de Conta (Ação em Pessoas) <li>Jornada da pessoa | <li>Selecionar lista estática de pessoas |
+| | [!UICONTROL Adicionar à Lista de Pessoas] | <li>Jornada de Conta (Ação em Pessoas) <li>Jornada da pessoa | <li>Lista estática de pessoas do Select |
 | | [!UICONTROL Atribuir ao Grupo de Compras] | <li>Jornada de conta | <li>Selecione o interesse na solução <li>Selecione a função |
 | | [!UICONTROL Momento Interessante] | <li>Jornada de conta <li>Jornada da pessoa | <li>Tipo <li>Descrição |
 | | [!UICONTROL Personalizar experiência da Web] (Beta) | <li>Jornada de conta | <li>Criar/editar experiência da Web |
 | | [!UICONTROL Remover do Grupo de Compras] | <li>Jornada de conta | <li>Selecione o interesse na solução |
-| | [!UICONTROL Remover da Lista de Pessoas] | <li>Jornada de Conta (Ação em Pessoas) <li>Jornada da pessoa | <li>Selecionar lista estática de pessoas |
+| | [!UICONTROL Remover da Lista de Pessoas] | <li>Jornada de Conta (Ação em Pessoas) <li>Jornada da pessoa | <li>Lista estática de pessoas do Select |
 | | [!UICONTROL Remover pessoa da Jornada] | <li>Jornada da pessoa | <li>Selecionar jornada da pessoa |
 | | [!UICONTROL Enviar email] | <li>Jornada de conta <li>Jornada da pessoa | <li>Criar email <li>Otimização de hora de envio (opcional, somente jornada de pessoa) |
 | | [!UICONTROL Enviar SMS] | <li>Jornada de conta | <li>Criar SMS |
 | | [!UICONTROL Enviar WhatsApp] | <li>Jornada de conta | <li>Criar mensagem do WhatsApp |
-| | [!UICONTROL Atualizar perfil da pessoa] | <li>Jornada de conta <li>Jornada da pessoa | <li>Selecionar atributo de pessoa <li>Definir novo valor |
-| [Marketo Engage](#marketo-engage-actions) | [!UICONTROL Adicionar à campanha de solicitação do Marketo] | <li>Jornada de conta <li>Jornada da pessoa | <li>Selecionar espaço de trabalho do Marketo Engage <li>Selecionar campanha de solicitação |
+| | [!UICONTROL Atualizar perfil da pessoa] | <li>Jornada de conta <li>Jornada da pessoa | <li>Atributo de pessoa do Select <li>Definir novo valor |
+| [Marketo Engage](#marketo-engage-actions) | [!UICONTROL Adicionar à campanha de solicitação do Marketo] | <li>Jornada de conta <li>Jornada da pessoa | <li>Selecionar espaço de trabalho do Marketo Engage <li>Campanha de solicitação Select |
 | | [!UICONTROL Adicionar à lista do Marketo] | <li>Jornada de conta <li>Jornada da pessoa | <li>Nome da conexão externa do Marketo <li>Nome da lista |
 | | [!UICONTROL Remover da lista do Marketo] | <li>Jornada de conta <li>Jornada da pessoa | <li>Nome da conexão externa do Marketo <li>Nome da lista |
 
@@ -152,7 +152,7 @@ Em uma jornada de conta ou pessoa, use uma ação em pessoas quando quiser aplic
 
 1. (_Somente jornadas de conta_) Nas propriedades do nó à direita, escolha **[!UICONTROL Pessoas]** para o contexto da ação.
 
-1. Selecione uma ação na lista e defina quaisquer valores para a ação.
+1. Select uma ação da lista e defina quaisquer valores para a ação.
 
    ![Nó do Jornada - executar uma ação em pessoas](./assets/node-take-action-people.png){width="700" zoomable="yes"}
 
@@ -164,7 +164,7 @@ As ações com base em pessoas B2B do Journey Optimizer são projetadas para ger
 
 Use esta ação para adicionar um perfil de pessoa a uma jornada de pessoa ativa. Quando uma pessoa entra no nó da ação, o sistema a adiciona como um membro do público-alvo para a jornada de pessoa especificada.
 
-Use o seletor **[!UICONTROL Selecionar Jornada de pessoa em tempo real]** para especificar a jornada de pessoa à qual você deseja adicionar o perfil de pessoa. É possível inserir texto no campo para filtrar a lista.
+Use o seletor da **[!UICONTROL Jornada de pessoa do Select Live]** para especificar a jornada de pessoa à qual você deseja adicionar o perfil de pessoa. É possível inserir texto no campo para filtrar a lista.
 
 ![Realizar uma ação - Adicionar pessoa à (outra) Jornada](./assets/node-action-add-to-person-journey.png){width="300"}
 
@@ -183,7 +183,7 @@ Use esta ação para encaminhar as pessoas para um público-alvo externo que pod
 Ao selecionar essa ação com base em pessoas, é possível criar um novo público-alvo externo ou selecionar na lista de públicos-alvo externos existentes.
 
 * Para públicos-alvo existentes, você pode escolher entre os públicos-alvo de clientes externos que foram criados somente em [!DNL Journey Optimizer B2B Edition].
-* Ao criar um público-alvo e usá-lo para esta ação de jornada, conecte o destino. Para obter mais informações, consulte [Criar uma nova conexão de destino](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/ui/connect-destination){target="_blank"} e [Visão geral da ativação](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/ui/activate/activation-overview#activate-audiences-from-the-destinations-catalog){target="_blank"} na documentação [!DNL Experience Platform].
+* Ao criar um público-alvo e usá-lo para esta ação de jornada, conecte o destino. Para obter mais informações, consulte [Criar uma nova conexão de destino](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/connect-destination){target="_blank"} e [Visão geral da ativação](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/ui/activate/activation-overview#activate-audiences-from-the-destinations-catalog){target="_blank"} na documentação [!DNL Experience Platform].
 
 ![Vídeo](../../assets/do-not-localize/icon-video.svg){width="30"} [Assista a uma visão geral de vídeo para orquestração de mídia paga](../data/linkedin-account-matched-audiences.md#orchestrate-paid-media-engagement)
 
@@ -209,7 +209,7 @@ _Para criar uma audiência externa :_
 
 _Para usar um público existente :_
 
-1. Clique em **[!UICONTROL Selecionar público-alvo de cliente externo]**.
+1. Clique em **[!UICONTROL Público-alvo de clientes externos do Select]**.
 
 1. Na caixa de diálogo, selecione o público-alvo que deseja usar.
 
@@ -223,7 +223,7 @@ _Para usar um público existente :_
 
 Use esta ação para adicionar pessoas a uma [lista de pessoas](../audiences/people-lists.md) estática. Quando uma pessoa atinge o nó de ação, o sistema a adiciona como membro da lista selecionada. Se a pessoa já for membro, a ação será ignorada.
 
-Clique em **[!UICONTROL Selecionar]** para escolher uma lista estática de pessoas, ou clique em **[!UICONTROL Criar]** para criar uma nova lista estática de pessoas. Para obter mais informações, consulte [Usar listas de pessoas no jornada](../audiences/people-lists-journeys.md).
+Clique em **[!UICONTROL Select]** para escolher uma lista estática de pessoas, ou clique em **[!UICONTROL Criar]** para criar uma nova lista estática de pessoas. Para obter mais informações, consulte [Usar listas de pessoas no jornada](../audiences/people-lists-journeys.md).
 
 ![Realizar uma ação - Adicionar à Lista de Pessoas](./assets/node-action-add-to-people-list.png){width="300"}
 
@@ -265,7 +265,7 @@ Use esta ação para remover perfis de pessoas de um [grupo de compras](../buyin
 
 Use esta ação para remover pessoas de uma [lista de pessoas](../audiences/people-lists.md) estática. Quando uma pessoa atinge o nó da ação, o sistema a remove da lista selecionada. Se a pessoa não for um membro, a ação será ignorada.
 
-Clique em **[!UICONTROL Selecionar]** para escolher a lista estática de pessoas. Para obter mais informações, consulte [Usar listas de pessoas no jornada](../audiences/people-lists-journeys.md).
+Clique em **[!UICONTROL Select]** para escolher a lista estática de pessoas. Para obter mais informações, consulte [Usar listas de pessoas no jornada](../audiences/people-lists-journeys.md).
 
 ![Realizar uma ação - Remover da Lista de Pessoas](./assets/node-action-remove-from-people-list.png){width="300"}
 
@@ -275,7 +275,7 @@ Clique em **[!UICONTROL Selecionar]** para escolher a lista estática de pessoas
 
 Use esta ação para remover um perfil de pessoa de uma jornada de pessoa. Quando uma pessoa entra no nó da ação, o sistema a remove como um membro do público-alvo da jornada de pessoa especificada.
 
-Use o seletor **[!UICONTROL Selecionar Jornada de pessoa]** para especificar a jornada de pessoa para a qual você deseja remover o perfil de pessoa. É possível inserir texto no campo para filtrar a lista.
+Use o seletor de **[!UICONTROL Jornada de pessoa do Select]** para especificar a jornada de pessoa para a qual você deseja remover o perfil de pessoa. É possível inserir texto no campo para filtrar a lista.
 
 ![Realizar uma ação - Remover pessoa da Jornada](./assets/node-action-remove-from-person-journey.png){width="300"}
 
@@ -313,7 +313,7 @@ Use esta ação para enviar uma mensagem de WhatsApp. Você pode criar, personal
 
 +++[!UICONTROL Atualizar perfil da pessoa]
 
-Use esta ação para alterar o valor de um [atributo de perfil de pessoas](../admin/field-mapping.md#xdm-business-person-attributes). Selecione o atributo e defina o novo valor.
+Use esta ação para alterar o valor de um [atributo de perfil de pessoas](../admin/field-mapping.md#xdm-business-person-attributes). Select o atributo e defina o novo valor.
 
 ![Realizar uma ação - Atualizar perfil da pessoa](./assets/node-action-update-person-profile.png){width="300"}
 
@@ -337,7 +337,7 @@ Por exemplo, suprimir campanhas no Marketo Engage para pessoas que fazem parte d
 
 +++[!UICONTROL Adicionar à campanha de solicitação do Marketo]
 
-Use esta ação para adicionar perfis de pessoas a uma [campanha de solicitação](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/request-campaign){target="_blank"} em uma instância conectada do Marketo Engage.
+Use esta ação para adicionar perfis de pessoas a uma [campanha de solicitação](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/request-campaign){target="_blank"} em uma instância conectada do Marketo Engage.
 
 Primeiro, selecione uma instância conectada do Marketo Engage. Em seguida, selecione o nome da campanha de solicitação.
 
@@ -347,7 +347,7 @@ Primeiro, selecione uma instância conectada do Marketo Engage. Em seguida, sele
 
 +++[!UICONTROL Adicionar à lista do Marketo]
 
-Use esta ação para adicionar pessoas a uma [Lista Estática](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"} em uma instância conectada do Marketo Engage.
+Use esta ação para adicionar pessoas a uma [Lista Estática](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"} em uma instância conectada do Marketo Engage.
 
 Primeiro, selecione uma instância conectada do Marketo Engage. Em seguida, selecione o nome da lista.
 
@@ -357,7 +357,7 @@ Primeiro, selecione uma instância conectada do Marketo Engage. Em seguida, sele
 
 +++[!UICONTROL Remover da lista do Marketo]
 
-Use esta ação para remover pessoas de uma [Lista Estática](https://experienceleague.adobe.com/pt-br/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"} no Marketo Engage.
+Use esta ação para remover pessoas de uma [Lista Estática](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists){target="_blank"} no Marketo Engage.
 
 Primeiro, selecione uma instância conectada do Marketo Engage. Em seguida, selecione o nome da lista.
 
@@ -367,4 +367,4 @@ Primeiro, selecione uma instância conectada do Marketo Engage. Em seguida, sele
 
 ## Vídeo de visão geral
 
->[!VIDEO](https://video.tv.adobe.com/v/3443250/?captions=por_br&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3443207/?learn=on)
