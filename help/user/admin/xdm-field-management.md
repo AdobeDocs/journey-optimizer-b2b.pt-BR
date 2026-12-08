@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Administration
 autotag-review: 2026-03-27T22:30:01.860Z
 TQID: https://experienceleague.adobe.com/csxH8-xWFB4SJT7s5Omra8tNnz4VsiJuNr3Ujzt-YC4
-source-git-commit: d7237ad4dfb17b8177315d942bb273422153ce23
+source-git-commit: d2a9548d3dd6c9b5e7b372399585d9586afe2091
 workflow-type: tm+mt
-source-wordcount: 1140
-ht-degree: 70%
-
+source-wordcount: '1327'
+ht-degree: 61%
 ---
-
 # Gerenciamento de campo XDM
 
 Os campos do Experience Data Model (XDM) são elementos de esquema que fornecem dados para o aplicativo [!DNL Journey Optimizer B2B Edition]. Use campos XDM como filtros e restrições em nós de jornada, grupos de compra e para recursos de conteúdo, como personalização de email e conteúdo condicional.
@@ -57,6 +55,25 @@ Os administradores que entendem o XDM e colaboram com engenheiros de dados ou pa
 
    * Use a guia **[!UICONTROL Eventos]** para [selecionar Eventos de Experiência do AEP específicos e seus campos associados](./configure-aep-events.md) a serem usados para nós de eventos de jornada.
 
+## Tipos e limites de campo compatíveis {#field-types-limits}
+
+[!DNL Journey Optimizer B2B Edition] mapeia cada campo XDM selecionado para um tipo de campo compatível. O tipo de destino pode ter um limite mais apertado que o esquema XDM. Por exemplo, um campo de sequência XDM não tem limite de comprimento padrão, mas [!DNL Journey Optimizer B2B Edition] limita os valores da sequência de caracteres a 255 ou 2.000 caracteres.
+
+A tabela a seguir lista os tipos XDM compatíveis e os limites que se aplicam a seus valores:
+
+| Tipo XDM | Tipo de Journey Optimizer B2B Edition | Limite |
+| --- | --- | --- |
+| String | String | 255 caracteres para [campos XDM padrão](./field-mapping.md). 2.000 caracteres para outros campos gerenciados. |
+| Número (duplo) | Flutuante | Os valores decimais podem ser arredondados. |
+| Inteiro, longo, curto, byte | Inteiro | -2.147.483.648 a 2.147.483.647 |
+| Booleano | Booleano | `true` ou `false` |
+| Data | Data | Ano 1000 a 9999 |
+| DateTime | DateTime | Ano 1000 a 9999 |
+
+Os tipos de objeto, mapa e matriz não são compatíveis. Campos enum usam o limite de seu tipo subjacente. Por exemplo, um campo de enumeração de string usa o limite de string.
+
+Para atributos de sequência de caracteres personalizados de pessoa, valores acima de 2.000 caracteres são cortados. A sincronização de conta e oportunidade rejeita valores acima do limite com o erro 610.
+
 ## Seleções de campo
 
 >[!IMPORTANT]
@@ -65,6 +82,7 @@ Os administradores que entendem o XDM e colaboram com engenheiros de dados ou pa
 
 Use a diretriz a seguir para fazer seleções de campo:
 
+* O Select somente campos com [tipos de campo compatíveis](#field-types-limits) e certifique-se de que seus valores permaneçam dentro dos limites de cada tipo.
 * Você pode adicionar novos campos somente depois que um esquema estiver sendo usado em uma jornada.
 * Excluir, renomear ou alterar tipos de campo pode causar problemas de funcionalidade de jornada. Tenha cuidado ao manipular esquemas.
 * Não renomeie ou exclua esquemas nem modifique chaves em esquemas relacionais.
@@ -101,7 +119,7 @@ Para selecionar campos do esquema de união, clique no nome da classe para abrir
 
 Quando você escolhe **[!UICONTROL Campos gerenciados]**, a caixa de diálogo _Selecionar campos_ lista todos os campos configuráveis.
 
-1. Selecione até 100 campos para cada esquema XDM.
+1. Select de até 100 campos para cada esquema XDM.
 
    Use o campo _[!UICONTROL Pesquisa]_ para filtrar a lista exibida por nome. Use o controle deslizante **[!UICONTROL Mostrar apenas campos selecionados]** para revisar as seleções atuais.
 

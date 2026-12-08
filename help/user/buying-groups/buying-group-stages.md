@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: d9b663ab-b785-4c49-8fc3-d3dda520c908
     internal-label: Automated decisioning
-source-git-commit: 21fbce544faf291ad01a3301a9981add95442097
+source-git-commit: 77228c1dddcf4a22335b3c5725e996e40c61a9cd
 workflow-type: tm+mt
 source-wordcount: '2326'
 ht-degree: 2%
@@ -113,7 +113,7 @@ As regras de transição determinam como um grupo de compras pode se mover de um
 
    À medida que você define as opções, há algumas medidas de proteção e mensagens integradas para ajudar você a evitar erros lógicos no fluxo. Você pode clicar em _[!UICONTROL Cancelar]_ para fechar a caixa de diálogo e retornar à página de guia _[!UICONTROL Estágios]_ sem alterações.
 
-1. Na seção _[!UICONTROL Selecionar estágio]_, designe estágios inicial e final para o fluxo:
+1. Na seção _[!UICONTROL Estágio do Select]_, designe os estágios inicial e final do fluxo:
 
    * **[!UICONTROL Estágio do ponto de entrada]** (obrigatório) - Designe um ou mais estágios de entrada para a oportunidade de grupo de compras.
 
@@ -232,7 +232,7 @@ Quando o modelo de estágios de compra estiver em um status _Live_ (publicado), 
 
 Para cada interesse de solução existente onde você deseja associar o modelo de estágios de grupo de compras, abra os detalhes de interesse da solução e adicione o modelo. Você também pode adicionar o modelo às propriedades ao [criar um interesse de solução](./solution-interests.md#create-a-solution-interest).
 
-1. Selecione a guia _[!UICONTROL Solution interest]_.
+1. Select na guia _[!UICONTROL Solution interest]_.
 
 1. Use um dos métodos a seguir para abrir as propriedades do interesse da solução que deseja editar:
 
@@ -241,9 +241,9 @@ Para cada interesse de solução existente onde você deseja associar o modelo d
 
    ![Menu Mais interesses da solução](assets/solution-interests-more-menu.png){width="500" zoomable="no"}
 
-1. Selecione o **[!UICONTROL Modelo de estágio de grupo de compras]** para usar a progressão de estágio de grupo de compras (opcional).
+1. Select o **[!UICONTROL Modelo de estágio de grupo de compra]** para usar a progressão de estágio de grupo de compra (opcional).
 
-   ![Selecione o modelo de estágios dos grupos de compra para o interesse da solução](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
+   ![Select o modelo de estágios de grupos de compra para o interesse da solução](assets/solution-interest-edit-buying-group-stages-model.png){width="700" zoomable="yes"}
 
 1. Se necessário, altere a configuração **[!UICONTROL Atualizar grupos de compra existentes]**.
 
@@ -345,7 +345,7 @@ Usando um [nó de ação de conta](../journeys/action-nodes.md#add-an-account-ba
 
    * Para **[!UICONTROL Ação nas contas]**, selecione **[!UICONTROL Atualizar Estágio do Grupo de Compras]**.
 
-   * Para **[!UICONTROL Selecionar interesse da solução]**, selecione um que esteja associado ao modelo de estágios de grupo de compras.
+   * Para **[!UICONTROL interesses de solução da Select]**, selecione um que esteja associado ao modelo de estágios de grupo de compras.
 
    * Para **[!UICONTROL Novo estágio]**, selecione o estágio para fazer a transição da conta.
 
@@ -367,7 +367,7 @@ Use a ocorrência de uma alteração de estágio de grupo de compra para mover a
 
 1. Nas propriedades do nó à direita, escolha **[!UICONTROL Contas]** para o tipo de evento.
 
-1. Para **[!UICONTROL Selecionar evento de contas]**, escolha **[!UICONTROL Alterar Estágio de Grupo de Compras]**.
+1. Para o **[!UICONTROL evento de contas do Select]**, escolha **[!UICONTROL Alteração no Estágio de Grupo de Compras]**.
 
 1. Clique em **[!UICONTROL Editar evento]** e defina os detalhes do evento.
 
@@ -387,4 +387,4 @@ Use a ocorrência de uma alteração de estágio de grupo de compra para mover a
 
 ## Vídeo de visão geral
 
->[!VIDEO](https://video.tv.adobe.com/v/3448699/?captions=por_br&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509253/?learn=on)
