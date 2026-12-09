@@ -34,7 +34,7 @@ topic_v2:
 source-git-commit: 33d5362f38ad8230c124c787ec99f70ce63447c4
 workflow-type: tm+mt
 source-wordcount: '605'
-ht-degree: 9%
+ht-degree: 13%
 ---
 # Painel de engajamento na Web
 
@@ -87,7 +87,7 @@ Esta tabela exibe as 10 páginas da Web mais visualizadas, ajudando você a iden
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_region"
 >title="Visualizações da página por região da conta"
->abstract="Contagens de exibições de página por região geográfica de contas ativamente associadas."
+>abstract="Contagens de visualizações de página por região geográfica das contas ativamente associadas."
 
 Essa visualização exibe as contagens de exibição de página por região de conta para exibições com uma associação de conta ativa. Use-a para comparar a atividade da Web entre regiões. Passe o mouse sobre uma barra no gráfico para exibir os seguintes detalhes:
 
@@ -101,7 +101,7 @@ Essa visualização exibe as contagens de exibição de página por região de c
 >[!CONTEXTUALHELP]
 >id="ajo-b2b_web_engagement_page_views_by_industry"
 >title="Visualizações da página por setor da conta"
->abstract="Contagens de exibições de página pela classificação setorial de contas ativamente associadas."
+>abstract="Contagens de visualizações de página por classificação do setor das contas ativamente associadas."
 
 Essa visualização exibe as contagens de exibições de página por setor de conta para exibições com uma associação de conta ativa. Use-a para comparar a atividade da Web entre os setores. Passe o mouse sobre uma barra no gráfico para exibir os seguintes detalhes:
 
